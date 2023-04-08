@@ -1,6 +1,6 @@
 # Tutorial
 ## List of commands
-Here is a list of commands along with their arguments
+Here is a list of commands along with their arguments:<br/>
 `H`<br/>
 `Q`<br/>
 `E error`<br/>
